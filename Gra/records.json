@@ -1,0 +1,32 @@
+[
+  {
+    "name": "JACK",
+    "macca": 40950,
+    "difficulty": "Normal",
+    "status": "CLEAR"
+  },
+  {
+    "name": "JACK",
+    "macca": 13750,
+    "difficulty": "Normal",
+    "status": "CLEAR"
+  },
+  {
+    "name": "JACK",
+    "macca": 10000,
+    "difficulty": "Normal",
+    "status": "FALLEN"
+  },
+  {
+    "name": "SKIBIDI",
+    "macca": 8640,
+    "difficulty": "Normal",
+    "status": "CLEAR"
+  },
+  {
+    "name": "JACK FROST",
+    "macca": 8460,
+    "difficulty": "Normal",
+    "status": "CLEAR"
+  }
+]
